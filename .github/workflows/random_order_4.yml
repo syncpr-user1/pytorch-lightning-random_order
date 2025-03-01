@@ -189,7 +189,7 @@ jobs:
         run: |
           echo $GITHUB_RUN_ID
           python -m coverage run --source ${{ env.COVERAGE_SCOPE }} \
-            -m pytest . -v --timeout=60 --durations=0 --json-report --json-report-file=./test-report.json --rank --rank-weight=0-0-0 --rank-level=method --rank-seed=$(cat ../../pytest_ranking_seed.txt)
+            -m pytest . -v --timeout=60 --durations=0 --json-report --json-report-file=./test-report.json --rank --rank-weight=0-0-0 --rank-level=method --rank-seed=${{ github.run_id }}
 
       - name: Save pytest-ranking cache
         id: save-pytest-ranking-cache
