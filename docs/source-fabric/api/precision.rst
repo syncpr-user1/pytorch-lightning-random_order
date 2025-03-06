@@ -24,4 +24,3 @@ Precision
     DeepSpeedPrecision
     TransformerEnginePrecision
     BitsandbytesPrecision
-    ITREXPrecision
